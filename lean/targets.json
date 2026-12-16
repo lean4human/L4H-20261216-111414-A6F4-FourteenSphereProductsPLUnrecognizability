@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3",
-      "source": {
-        "revision": "cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
-        "path": "README.md",
-        "sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
-        "authors": [
-          "Open Problem Garden (rybu)",
-          "Marc Kegel",
-          "Shana Yunsheng Li",
-          "Qiuyu Ren"
-        ],
-        "locator": "Open Problem Garden, node 37161, Discussion, fourteen summands",
-        "prior_credit": "The Garden gives fourteen summands. Corollary 1.5 of Kegel, Li and Ren proves smooth unrecognizability for all counts at least nine."
-      },
       "reading": {
         "en": {
           "statement": "No algorithm decides whether a triangulated closed four-manifold is PL homeomorphic to the connected sum of fourteen copies of $S^2\\times S^2$.",
@@ -38,7 +23,46 @@
           "title": "十四个球面乘积的连通和不可识别",
           "value": "即使固定这一种四维流形，也没有识别算法。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Index zero denotes one product. Each of thirteen successor steps adds one more copy, with exactly the chosen five vertices shared. Either orientation of gluing yields the same unoriented type since a reflection of one factor reverses product orientation.",
+        "correspondence": {
+          "conclusion": "No computable predicate recognizes this fixed PL type on every closed four-manifold input.",
+          "correspondence": "On the product of two triangular faces use the staircase triangulation. A five-element chain of grid vertices projecting to at most three values on each axis must use exactly three on both and is a maximal monotone path. Taking all such chains triangulates both boundaries' product compatibly. Removing one four-simplex from each copy and identifying their boundaries performs a connected sum. No other vertices coincide. The freely named endpoints absorb isomorphisms.",
+          "definitions": "A code is a list of lists of natural numbers naming facets. Order and repetitions disappear on decoding. Each facet has d+1 distinct vertices. For a vertex, remove it from each incident facet to get the link. Closedness requires a nonempty pure complex and sphere links at all vertices. A move exchanges the facets containing A for those containing B. Every other facet contains neither A nor B as a subset, so the link of A is exactly the boundary of B and B is absent. Swapping A and B reverses the move. Each simplicial relabeling extends on its finite support to a permutation of the naturals. Transport all later moves by the inverse permutation to absorb relabelings into the freely labeled endpoint.",
+          "hypotheses": "Input a finite list of facets of a closed combinatorial four-manifold. Take the ordinary connected sum of unoriented copies of the standard product.",
+          "reviewer": "site-review-c5dpfwX6QndwO8bsW_afskSnBJqYYnz6sll0gTjlEw4",
+          "scope": "Corollary 1.5 covers fourteen in the smooth category. In dimension four the PL and smooth recognition problems agree. The topological bound alone would not justify this conclusion.",
+          "source_statement": "No algorithm decides whether a triangulated closed four-manifold is PL homeomorphic to the connected sum of fourteen copies of $S^2\\times S^2$."
+        },
+        "dependencies": "Mathlib computable predicates on nested lists, finite sets of facets and reflexive transitive closure.",
+        "domains": "Input a finite list of facets of a closed combinatorial four-manifold. Take the ordinary connected sum of unoriented copies of the standard product.",
+        "evidence": {
+          "audit_sha256": "5d0806764b0641503551629faf21e2306d1e2932f64d30124e515e9827cf23dc",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d7eae5c92353e515b9da160e3edccb2b37ac65af9de5380b42662f40273f1090"
+        },
+        "nonvacuity": "The product uses two tetrahedral boundaries. At every sum step take a fresh copy with a single facet identified, using fresh labels outside that facet.",
+        "preparer": "site-publication-cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+        "reviewer": "site-review-c5dpfwX6QndwO8bsW_afskSnBJqYYnz6sll0gTjlEw4",
+        "source_sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
+        "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Marc Kegel",
+          "Shana Yunsheng Li",
+          "Qiuyu Ren"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, fourteen summands",
+        "path": "README.md",
+        "prior_credit": "The Garden gives fourteen summands. Corollary 1.5 of Kegel, Li and Ren proves smooth unrecognizability for all counts at least nine.",
+        "revision": "cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+        "sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d"
+      },
+      "state": "ready",
+      "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3"
     }
   }
 }
