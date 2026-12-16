@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111414-A6F4-FourteenSphereProductsPLUnrecognizability",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3",
+      "source": {
+        "revision": "cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+        "path": "README.md",
+        "sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Marc Kegel",
+          "Shana Yunsheng Li",
+          "Qiuyu Ren"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, fourteen summands",
+        "prior_credit": "The Garden gives fourteen summands. Corollary 1.5 of Kegel, Li and Ren proves smooth unrecognizability for all counts at least nine."
+      },
+      "reading": {
+        "en": {
+          "statement": "No algorithm decides whether a triangulated closed four-manifold is PL homeomorphic to the connected sum of fourteen copies of $S^2\\times S^2$.",
+          "title": "Unrecognizability of a connected sum of fourteen products of spheres",
+          "value": "Even this one fixed four-manifold has no recognition algorithm."
+        },
+        "zh": {
+          "statement": "不存在算法判定给定的闭四维流形三角剖分是否与十四个 $S^2\\times S^2$ 的连通和分片线性同胚。",
+          "title": "十四个球面乘积的连通和不可识别",
+          "value": "即使固定这一种四维流形，也没有识别算法。"
+        }
+      }
+    }
+  }
 }
