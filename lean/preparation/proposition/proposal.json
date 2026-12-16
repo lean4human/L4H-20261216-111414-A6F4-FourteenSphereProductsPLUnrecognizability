@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "undecidable",
+      "id": "decision",
+      "lean_fragment": "¬ recognize37161 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$ S^2 \\times S^2 $",
+      "id": "product",
+      "lean_fragment": "product37161 K",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "14 copies",
+      "id": "number",
+      "lean_fragment": "chain37161 13 L",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "combinatorially equivalent",
+      "id": "comparison",
+      "lean_fragment": "Relation.ReflTransGen (move37161 4) K L",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+  "reading": {
+    "en": {
+      "contribution": "Even this one fixed four-manifold has no recognition algorithm.",
+      "credit": "The Garden gives fourteen summands. Corollary 1.5 of Kegel, Li and Ren proves smooth unrecognizability for all counts at least nine.",
+      "motivation": "This comparison manifold differs from the standard four-sphere.",
+      "statement": "No algorithm decides whether a triangulated closed four-manifold is PL homeomorphic to the connected sum of fourteen copies of $S^2\\times S^2$.",
+      "title": "Unrecognizability of a connected sum of fourteen products of spheres"
+    },
+    "zh": {
+      "contribution": "即使固定这一种四维流形，也没有识别算法。",
+      "credit": "原页指定十四份。Kegel、Li 和 Ren 的推论 1.5 证明了份数至少为九时光滑识别不可判定。",
+      "motivation": "这一比较对象与标准四球面不同。",
+      "statement": "不存在算法判定给定的闭四维流形三角剖分是否与十四个 $S^2\\times S^2$ 的连通和分片线性同胚。",
+      "title": "十四个球面乘积的连通和不可识别"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-111414-A6F4-FourteenSphereProductsPLUnrecognizability",
+  "review_scope": {
+    "boundary_cases": "Index zero denotes one product. Each of thirteen successor steps adds one more copy, with exactly the chosen five vertices shared. Either orientation of gluing yields the same unoriented type since a reflection of one factor reverses product orientation.",
+    "correspondence": {
+      "conclusion": "No computable predicate recognizes this fixed PL type on every closed four-manifold input.",
+      "correspondence": "On the product of two triangular faces use the staircase triangulation. A five-element chain of grid vertices projecting to at most three values on each axis must use exactly three on both and is a maximal monotone path. Taking all such chains triangulates both boundaries' product compatibly. Removing one four-simplex from each copy and identifying their boundaries performs a connected sum. No other vertices coincide. The freely named endpoints absorb isomorphisms.",
+      "definitions": "A code is a list of lists of natural numbers naming facets. Order and repetitions disappear on decoding. Each facet has d+1 distinct vertices. For a vertex, remove it from each incident facet to get the link. Closedness requires a nonempty pure complex and sphere links at all vertices. A move exchanges the facets containing A for those containing B. Every other facet contains neither A nor B as a subset, so the link of A is exactly the boundary of B and B is absent. Swapping A and B reverses the move. Each simplicial relabeling extends on its finite support to a permutation of the naturals. Transport all later moves by the inverse permutation to absorb relabelings into the freely labeled endpoint.",
+      "hypotheses": "Input a finite list of facets of a closed combinatorial four-manifold. Take the ordinary connected sum of unoriented copies of the standard product.",
+      "reviewer": "site-review-c5dpfwX6QndwO8bsW_afskSnBJqYYnz6sll0gTjlEw4",
+      "scope": "Corollary 1.5 covers fourteen in the smooth category. In dimension four the PL and smooth recognition problems agree. The topological bound alone would not justify this conclusion.",
+      "source_statement": "No algorithm decides whether a triangulated closed four-manifold is PL homeomorphic to the connected sum of fourteen copies of $S^2\\times S^2$."
+    },
+    "dependencies": "Mathlib computable predicates on nested lists, finite sets of facets and reflexive transitive closure.",
+    "domains": "Input a finite list of facets of a closed combinatorial four-manifold. Take the ordinary connected sum of unoriented copies of the standard product.",
+    "nonvacuity": "The product uses two tetrahedral boundaries. At every sum step take a fresh copy with a single facet identified, using fresh labels outside that facet.",
+    "preparer": "site-publication-cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+    "reviewer": "site-review-c5dpfwX6QndwO8bsW_afskSnBJqYYnz6sll0gTjlEw4",
+    "source_sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
+    "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (rybu)",
+      "Marc Kegel",
+      "Shana Yunsheng Li",
+      "Qiuyu Ren"
+    ],
+    "locator": "Open Problem Garden, node 37161, Discussion, fourteen summands",
+    "path": "README.md",
+    "prior_credit": "The Garden gives fourteen summands. Corollary 1.5 of Kegel, Li and Ren proves smooth unrecognizability for all counts at least nine.",
+    "revision": "cc7b617d71c9cfe50e77d2b5138ff167daaad8d9",
+    "sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d"
+  },
+  "source_digest": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
+  "sources": {
+    "README.md": {
+      "sha256": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Fintype.Prod\nimport Mathlib.Data.Fintype.Fin\nimport Mathlib.Data.Finset.Powerset\nimport Mathlib.Computability.RE\nimport Mathlib.Data.Finset.Union\nimport Mathlib.Data.Finset.Card\nimport Mathlib.Logic.Relation\n\nabbrev Facets37161 := Finset (Finset ℕ)\nabbrev Code37161 := List (List ℕ)\n\ndef read37161 (w : Code37161) : Facets37161 :=\n  (w.map List.toFinset).toFinset\n\ndef move37161 (d : ℕ) (K L : Facets37161) : Prop :=\n  ∃ (A B : Finset ℕ) (C : Facets37161),\n    A.Nonempty ∧ B.Nonempty ∧ Disjoint A B ∧ A.card + B.card = d + 2 ∧\n    (∀ t ∈ C, ¬ A ⊆ t ∧ ¬ B ⊆ t) ∧\n    K = C ∪ B.image (fun b => (A ∪ B).erase b) ∧\n    L = C ∪ A.image (fun a => (A ∪ B).erase a)\n\ndef sphere37161 (d : ℕ) (K : Facets37161) : Prop :=\n  ∃ s : Finset ℕ, s.card = d + 2 ∧\n    Relation.ReflTransGen (move37161 d) K (s.image fun v => s.erase v)\n\ndef closed37161 (d : ℕ) (K : Facets37161) : Prop :=\n  K.Nonempty ∧ (∀ t ∈ K, t.card = d + 1) ∧\n    ∀ v ∈ K.biUnion id, sphere37161 (d - 1)\n      ((K.filter fun t => v ∈ t).image fun t => t.erase v)\n\ndef recognize37161 (d : ℕ) (Q : Facets37161 → Prop) : Prop :=\n  ∃ p : Code37161 → Prop, ComputablePred p ∧\n    ∀ w, closed37161 d (read37161 w) → (p w ↔ Q (read37161 w))\n\ndef product37161 (K : Facets37161) : Prop :=\n  ∃ f : Fin 4 × Fin 4 → ℕ, Function.Injective f ∧\n    K = ((Finset.univ : Finset (Fin 4 × Fin 4)).powerset.filter fun s =>\n      s.card = 5 ∧ (s.image Prod.fst).card ≤ 3 ∧ (s.image Prod.snd).card ≤ 3 ∧\n      ∀ u ∈ s, ∀ v ∈ s, (u.1 ≤ v.1 ∧ u.2 ≤ v.2) ∨ (v.1 ≤ u.1 ∧ v.2 ≤ u.2)).image\n        (fun s => s.image f)\n\ndef chain37161 : ℕ → Facets37161 → Prop\n  | 0, K => product37161 K\n  | n + 1, K => ∃ X Y : Facets37161, chain37161 n X ∧ product37161 Y ∧\n      ∃ t ∈ X, t ∈ Y ∧ (X.biUnion id ∩ Y.biUnion id) = t ∧\n        K = X.erase t ∪ Y.erase t\n\ndef wishpool_target_prop : Prop :=\n  ¬ recognize37161 4 (fun K =>\n    ∃ L, chain37161 13 L ∧ Relation.ReflTransGen (move37161 4) K L)",
+    "state": "preparing",
+    "target_digest": "b65726f5ac126ad32a13a4b4180a4870e72af337f0c0b393d9f0df5c7c9812c3"
+  },
+  "target_id": "proposition"
+}
