@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "算法可以在无效编码上任意作答",
+      "clause": "decision",
+      "conclusion": "结论排除该固定流形的判定算法",
+      "definitions": "判据输出与到指定连通和的可达性等价",
+      "dependencies": "书面结果的光滑下限九适用于十四",
+      "hypotheses": "输入须非空纯四维且点链接为三球面",
+      "nonvacuity": "合法连通和自身是可达的肯定实例",
+      "quantifiers": "否定一个相同程序对所有闭四流形正确",
+      "scope_and_credit": "沿用原条目数值，不将范围扩大",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "若任一投影仅两点则链长至多四",
+      "clause": "product",
+      "conclusion": "每对三角面有六条阶梯极大链",
+      "definitions": "两个投影各至多三点，恰落在四面体边界",
+      "dependencies": "有序单形乘积的阶梯剖分在公共面相容",
+      "hypotheses": "五点全链要求两坐标各有至少两次增加",
+      "nonvacuity": "四乘四对三角面各六条共九十六个极大面",
+      "quantifiers": "存在一张十六点乘积上的单射标号表",
+      "scope_and_credit": "模型确为两张二维球面的直积",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "零次粘合已含一份，不能再添十四次",
+      "clause": "number",
+      "conclusion": "十三次粘合后总数恰为十四份",
+      "definitions": "共用点集恰为双方共有的一个五点面",
+      "dependencies": "反射一球因子允许反转定向的同胚",
+      "hypotheses": "删去两侧该面，其余面保留整条公共边界",
+      "nonvacuity": "每步可对其余十一个顶点取新标号",
+      "quantifiers": "初值一个乘积，继后每步恰添一个乘积",
+      "scope_and_credit": "连通和的份数与原文十四份一致",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "终点可任选标号，零步也在闭包内",
+      "clause": "comparison",
+      "conclusion": "组合可达恰判别固定连通和的分片线性类型",
+      "definitions": "用四维双星移动的自反传递闭包比较",
+      "dependencies": "四维兼容光滑结构唯一使光滑结果适用",
+      "hypotheses": "输入和粘合结果都是闭组合四流形",
+      "nonvacuity": "粘合结果用自身为终点就是肯定例",
+      "quantifiers": "存在一个合法粘合结果和到它的有限变换",
+      "scope_and_credit": "文献推论覆盖十四份，无需推广到单份",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d7eae5c92353e515b9da160e3edccb2b37ac65af9de5380b42662f40273f1090",
+  "repository": "lean4human/L4H-20261216-111414-A6F4-FourteenSphereProductsPLUnrecognizability",
+  "reviewer_operation": "site-review-c5dpfwX6QndwO8bsW_afskSnBJqYYnz6sll0gTjlEw4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对乘积复形及连通和的具体模型。两个四面体边界相乘，按两个坐标同时单调的五点链取极大面。初值一个乘积，递推十三次正好十四个，以共用四单形边界粘合，再要求在此组合等价类上不可识别。",
+  "source_digest": "5ad0f1a17779e7d0766e856606a316c70e198fce7de379e1881eb4cb4627025d",
+  "target_id": "proposition"
+}
